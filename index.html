@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <meta name="description" content="Vibhu Dhunna — Electronics and Instrumentation Engineering undergraduate, exploring technology, design and business operations.">
+  <title>Vibhu Dhunna | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="page-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Vibhu Dhunna home"><span class="brand-mark">VD</span><span>VIBHU DHUNNA</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact" class="nav-contact">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span><span id="availability"></span></p>
+        <h1>Building at the intersection of <em>technology</em>, design &amp; ideas.</h1>
+        <p class="hero-summary" id="hero-summary"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button button-quiet" id="hero-email" href="#">Get in touch <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span id="hero-location"></span><span class="meta-divider"></span><span id="hero-degree"></span></div>
+      </div>
+      <aside class="hero-card reveal">
+        <div class="card-topline"><span>PERSONAL PROFILE</span><span class="mono">01 / 04</span></div>
+        <div class="orbital-art" aria-hidden="true">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+          <div class="orb-core">VD<span>+</span></div><i class="node node-a"></i><i class="node node-b"></i><i class="node node-c"></i>
+        </div>
+        <div class="hero-card-bottom"><div><span class="small-label">CURRENTLY</span><strong id="current-study"></strong></div><span class="card-arrow">↗</span></div>
+      </aside>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="section-shell intro-section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 — THE PERSON</p><h2>Curiosity with<br><em>direction.</em></h2></div>
+      <div class="intro-content reveal"><p class="lead" id="profile-text"></p><div class="focus-line"><span class="small-label">AREAS OF INTEREST</span><div id="interest-tags" class="tag-row"></div></div></div>
+    </section>
+
+    <section class="section-shell" id="education">
+      <div class="section-heading reveal"><p class="eyebrow">02 — THE FOUNDATION</p><h2>Learning in<br><em>progress.</em></h2></div>
+      <div class="timeline" id="education-list"></div>
+    </section>
+
+    <section class="section-shell" id="experience">
+      <div class="section-heading reveal"><p class="eyebrow">03 — EXPERIENCE</p><h2>Learning by<br><em>doing.</em></h2><p class="section-note">A growing collection of experiences, responsibilities and lessons.</p></div>
+      <div class="experience-list" id="experience-list"></div>
+    </section>
+
+    <section class="section-shell projects-section" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">04 — SELECTED WORK</p><h2>Ideas into<br><em>experiments.</em></h2><p class="section-note">Projects that turn concepts into practical, explainable work.</p></div>
+      <div class="project-grid" id="project-list"></div>
+    </section>
+
+    <section class="section-shell split-section">
+      <div id="leadership">
+        <div class="section-heading reveal"><p class="eyebrow">05 — LEADERSHIP</p><h2>Beyond the<br><em>classroom.</em></h2></div>
+        <div id="leadership-list" class="leadership-list"></div>
+      </div>
+      <div id="skills">
+        <div class="section-heading reveal"><p class="eyebrow">06 — TOOLKIT</p><h2>What I bring<br><em>to the table.</em></h2></div>
+        <div id="skills-list" class="skills-list"></div>
+      </div>
+    </section>
+
+    <section class="section-shell contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">07 — THE NEXT STEP</p>
+        <h2>Good things begin<br>with a <em>conversation.</em></h2>
+        <p id="contact-copy"></p>
+        <a class="button button-primary" id="contact-email" href="#">Start a conversation <span>↗</span></a>
+        <div class="contact-links" id="contact-links"></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>© <span id="year"></span> <span id="footer-name"></span></span><span>DESIGNED WITH INTENTION · BUILT TO EVOLVE</span><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>
