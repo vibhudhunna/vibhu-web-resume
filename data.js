@@ -79,6 +79,16 @@ window.RESUME_DATA = {
       link: "https://github.com/vibhudhunna/traffic-light-fsm-logisim",
       linkLabel: "4-State Traffic Light Controller"
     },
+       {
+      number: "02",
+      category: "DIGITAL DESIGN · FPGA IMPLEMENTATION",
+      title: "Verilog Vending Machine Controller",
+      description: "Designed and implemented a vending machine controller in Verilog, focusing on state management, input handling, and output control.",
+      stack: ["Verilog HDL", "Digital Logic Design", "FSM", "Xilinx Vivado"],
+      link: "https://github.com/vibhudhunna/verilog-vending-machine-controller",
+      linkLabel: "Verilog Vending Machine Controller"
+    },
+
 
   ],
   leadership: [
